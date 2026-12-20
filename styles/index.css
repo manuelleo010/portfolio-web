@@ -56,7 +56,7 @@ body{
 }
 .header-container div ul a li:hover{
     color: black;
-    transform: scale(1.2);
+    transform: scale(1.5);
 }
  .header-container .side-bar ,.header-container .close{
     display: none;
@@ -75,10 +75,11 @@ a{
 
 #active{
     background-color: #ff6347;
-    padding: 0.2em;
+    padding: 0.1em;
     transition: all 0.3s ease;
     transform: scale(1.1);
     border-radius: 20px;
+    padding: 0.6em;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -89,7 +90,7 @@ a{
     background-color: #ff6347;
     padding: 0.5em;
     transition: all 0.3s ease;
-    transform: scale(1.2);
+    transform: scale(1.5);
     border-radius: 20px;
     color: #333;
     cursor: pointer;
@@ -138,7 +139,7 @@ main{
   left: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Ensures images cover the container */
+  object-fit: fill; /* Ensures images cover the container */
   opacity: 0;
   animation: crossfade 9s infinite; /* 3 images * 3s per image */
 }
@@ -149,10 +150,10 @@ main{
   animation-delay: 0s;
 }
 .slide:nth-child(2) {
-  animation-delay: 2s; /* Delay by duration / number of images */
+  animation-delay: 3s; /* Delay by duration / number of images */
 }
 .slide:nth-child(3) {
-  animation-delay: 6s;
+  animation-delay: 3s;
 }
 
 

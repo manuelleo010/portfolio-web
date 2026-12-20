@@ -59,13 +59,13 @@ summary:focus-visible{
 
 #active{
     min-height: 2.5rem;
-    padding: 0.5rem 0.85rem;
+    padding: 0.6em;
     border-radius: 999px;
     transform: none;
 }
 
 #active:hover{
-    padding: 0.5rem 0.85rem;
+    padding: 0.6em;
     border-radius: 999px;
     transform: none;
 }
