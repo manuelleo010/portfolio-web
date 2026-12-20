@@ -27,7 +27,7 @@ body{
     transition: all 0.3s ease;
 }
 .header-container .icon-box i:hover{
-    color: #ff6347;
+    color: black;
     transform: scale(1.2);
 }
 .header-container .icon-box{
