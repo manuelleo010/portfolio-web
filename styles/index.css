@@ -337,6 +337,8 @@ main{
 }
 
 .mini-boxes [class="box 3"]{
+    height: fit-content;
+    align-self: start;
     grid-row-start: 3;
 }
 .mini-boxes [class="box 4"]{

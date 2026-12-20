@@ -54,7 +54,7 @@ summary:focus-visible{
 
 .header-container div ul a li:hover{
     color: #ff6347;
-    transform: none;
+    transform: scale(1.08);
 }
 
 #active{
@@ -152,7 +152,6 @@ main{
 .widgets .box:hover,
 .tech:hover,
 .health:hover{
-    transform: none;
     transition: box-shadow 0.2s ease, opacity 0.2s ease;
 }
 
@@ -275,6 +274,12 @@ main{
     grid-row: auto;
 }
 
+.mini-boxes [class="box 3"]{
+    height: fit-content;
+    min-height: 0;
+    align-self: start;
+}
+
 .mini-boxes [class="box 5"]{
     grid-column: 1 / -1;
     min-height: 7rem;
@@ -389,8 +394,7 @@ main{
 
 .tech:hover,
 .health:hover{
-    cursor: default;
-    animation: none;
+    cursor: pointer;
 }
 
 .widgets{
