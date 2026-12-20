@@ -263,6 +263,18 @@ main{
     overflow-wrap: anywhere;
 }
 
+.contact-quote{
+    display: flex;
+    flex-direction: column;
+    align-self: start;
+    gap: 5px;
+    min-width: 0;
+}
+
+.contact-quote [class="box 3"]{
+    align-self: stretch;
+}
+
 .mini-boxes .box h2{
     margin-top: 0;
     line-height: 1.25;
@@ -281,7 +293,6 @@ main{
 }
 
 .mini-boxes [class="box 5"]{
-    grid-column: 1 / -1;
     min-height: 7rem;
     padding: 1.25rem;
     text-align: center;
@@ -662,6 +673,18 @@ footer section p{
         grid-column: auto;
         min-height: 0;
         padding: 1rem;
+    }
+
+    .contact-quote{
+        display: contents;
+    }
+
+    .mini-boxes [class="box 4"]{
+        order: 1;
+    }
+
+    .contact-quote [class="box 5"]{
+        order: 2;
     }
 
     .skills-main{
